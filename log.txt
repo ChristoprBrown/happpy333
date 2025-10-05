@@ -2,3 +2,4 @@ Add test case for W [PxjUAx] line 3.2
 Refactor codebase with Z [XK2BoT] line 4.3
 Update documentation [o14NuH] line 6.2
 Update documentation [o14NuH] line 6.3
+Refactor codebase with Z [zEANtf] line 10.3
